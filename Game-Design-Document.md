@@ -25,6 +25,14 @@ There will be quests to take on and complete with various rewards
 A time constraint would help keep the player engaged
 
 battle: idk yet
+All enemies have a rhythm 
+Most enemies will not be musical, will just have exaggerated percussion instruments
+The player can dodge left right, up or down.
+Dodging won't be a necessary mechanic for most fights, but would be a good way to add difficulty and reward player skill
+On the players turn, they can activate skills or attack
+Having malleable attack music that is nuanced with each enemy would be a cool effect
+
+
 
 
 
